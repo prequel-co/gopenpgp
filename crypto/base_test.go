@@ -22,7 +22,7 @@ var testProfiles []*profile.Custom
 var testProfileNames []string
 
 func readTestFile(name string, trimNewlines bool) string {
-	data, err := os.ReadFile("testdata/" + name) // nolint
+	data, err := os.ReadFile("testdata/" + name) //nolint
 	if err != nil {
 		panic(err)
 	}
